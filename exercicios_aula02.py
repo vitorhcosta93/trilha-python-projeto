@@ -15,8 +15,8 @@
 
 # 3. Desenvolva um programa que multiplique dois números fornecidos pelo usuário e mostre o resultado.
 
-# numero1 = int(input("Digite um número: "))
-# numero2 = int(input("Digite outro número: "))
+numero1 = int(input("Digite um número: "))
+numero2 = int(input("Digite outro número: "))
 
 # print(numero1 * numero2)
 
