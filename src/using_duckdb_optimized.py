@@ -21,8 +21,8 @@ def create_duckdb(file_path: str) -> None:
             )
             GROUP BY station
             ORDER BY station
-        """).show()
-
+        """).execute()
+        
     except duckdb.IOException as e:
         raise FileNotFoundError(f"Arquivo não encontrado: {file_path}") from e
 
